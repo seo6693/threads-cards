@@ -1,39 +1,31 @@
 {
- "updated": "2026-12-02T22:04+09:00",
- "posts_28d": 6,
- "avg_views_28d": 9.5,
+ "updated": "2026-12-04T02:13+09:00",
+ "posts_28d": 4,
+ "avg_views_28d": 11.5,
  "formula_weights": {
   "상황 질문": 1.0,
-  "손해 피하기": 0.91,
-  "숫자": 0.91,
-  "반전": 0.91,
-  "저격": 0.99
+  "손해 피하기": 1.0,
+  "숫자": 1.0,
+  "반전": 0.9,
+  "저격": 0.95
  },
  "formulas": {
-  "손해 피하기": {
-   "avg": 6.0,
-   "n": 1
-  },
-  "숫자": {
-   "avg": 6.0,
-   "n": 1
-  },
   "저격": {
    "avg": 9.0,
    "n": 1
   },
   "반전": {
-   "avg": 6.0,
+   "avg": 7.0,
    "n": 1
   }
  },
  "types": {
-  "대표": {
-   "avg": 6.8,
-   "n": 4
-  },
   "꿀팁": {
    "avg": 15.0,
+   "n": 2
+  },
+  "대표": {
+   "avg": 8.0,
    "n": 2
   }
  },
@@ -46,17 +38,9 @@
    "avg": 10.0,
    "n": 1
   },
-  "12시": {
-   "avg": 6.0,
-   "n": 1
-  },
   "13시": {
-   "avg": 7.5,
+   "avg": 8.0,
    "n": 2
-  },
-  "23시": {
-   "avg": 6.0,
-   "n": 1
   }
  },
  "top_posts": [
@@ -88,22 +72,13 @@
    "permalink": "https://www.threads.com/@kkul394/post/DfgebyWliOA"
   },
   {
-   "views": 6,
-   "hook_formula": "손해 피하기",
-   "topic_source": "링크 저장분(코엔자임Q10) · 쿠팡 '코엔자임Q10' 연관검색어 1순위 '코큐텐' → '코큐텐' 판매량순 2위 고려은단 코엔자임Q10(리뷰 7,140·6,000명 이상 만족·복용 편의성 아주편해요 88%) · 라벨 '1일 섭취량 최대 함량 100mg' · 쿠팡파트너스 로그인 풀림으로 링크 저장분 사용 · Higgsfield 크레딧 소진으로 scene_story 대신 buying_guide(직전 tip_post와 형식 중복 회피)",
-   "product": "고려은단 코엔자임Q10 90정 2개",
-   "format": "buying_guide",
-   "when": "11/05 12:27",
-   "permalink": "https://www.threads.com/@kkul394/post/DfWEOrBlvG_"
-  },
-  {
-   "views": 6,
-   "hook_formula": "숫자",
-   "topic_source": "11월 season_topics '연말 회식 시즌 대비(밀크씨슬)' · 쿠팡파트너스 로그인 풀림으로 링크 저장분(남은 1개) 사용 · 상품 페이지 확인(120정×2개 31,900원 11%↓·1정당 133원·리뷰 13,189·효능 아주만족 71%·라벨 1일 섭취량당 실리마린 130mg) · 효능 만족 80% 미만이라 tip 규칙(리뷰 100개 이상 관련 상품)으로 연결 · Higgsfield 크레딧 0.21(필요 0.25) 부족으로 scene_story 대신 review_digest(tip_post·buying_guide 최근 2회 사용)",
-   "product": "고려은단 퓨어 밀크씨슬 120정 2개",
-   "format": "review_digest",
-   "when": "11/05 23:51",
-   "permalink": "https://www.threads.com/@kkul394/post/DfXSfeDEYNT"
+   "views": 7,
+   "hook_formula": "반전",
+   "topic_source": "make-up(07:37 story 회차) · 11월 season_topics '수험생 가족 오후 처짐(마그네슘)' · 쿠팡파트너스 로그인 풀림 → 링크 저장분 99바이탈 맘편한 마그네슘(리뷰 1,023·효능 아주만족 95%·1개 9,900원) · 종근당 비타민D 저장분은 오늘 다른 회차가 사용 · Higgsfield 크레딧 부족(0.21<0.25) → tip 형식 대신 problem_solution(tip_post·buying_guide는 최근 2개 형식)",
+   "product": "99바이탈 맘편한 마그네슘 360정",
+   "format": "problem_solution",
+   "when": "11/09 13:30",
+   "permalink": "https://www.threads.com/@kkul394/post/DfgelRZFvez"
   }
  ]
 }
