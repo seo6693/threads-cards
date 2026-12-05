@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-05T07:27+09:00",
- "posts_28d": 4,
- "avg_views_28d": 11.5,
+ "updated": "2026-12-06T07:16+09:00",
+ "posts_28d": 3,
+ "avg_views_28d": 8.7,
  "formula_weights": {
   "상황 질문": 1.0,
   "손해 피하기": 1.0,
   "숫자": 1.0,
-  "반전": 0.9,
-  "저격": 0.95
+  "반전": 0.95,
+  "저격": 1.01
  },
  "formulas": {
   "저격": {
@@ -20,20 +20,16 @@
   }
  },
  "types": {
-  "꿀팁": {
-   "avg": 15.0,
-   "n": 2
-  },
   "대표": {
    "avg": 8.0,
    "n": 2
+  },
+  "꿀팁": {
+   "avg": 10.0,
+   "n": 1
   }
  },
  "hours": {
-  "03시": {
-   "avg": 20.0,
-   "n": 1
-  },
   "05시": {
    "avg": 10.0,
    "n": 1
@@ -44,15 +40,6 @@
   }
  },
  "top_posts": [
-  {
-   "views": 20,
-   "hook_formula": "",
-   "topic_source": "make-up(07:37 story 회차) · 파트너스 로그인 풀림 → 링크 저장분 · Higgsfield 요금제 오류 2회 → tip_post",
-   "product": "TRUEME 리포좀 글루타치온 98% 90정 2개",
-   "format": "tip_post",
-   "when": "11/08 03:48",
-   "permalink": "https://www.threads.com/@kkul394/post/Dfc3LYvIHEn"
-  },
   {
    "views": 10,
    "hook_formula": "",
