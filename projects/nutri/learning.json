@@ -1,71 +1,16 @@
 {
- "updated": "2026-12-07T07:21+09:00",
- "posts_28d": 3,
- "avg_views_28d": 8.7,
+ "updated": "2026-12-08T13:16+09:00",
+ "posts_28d": 0,
+ "avg_views_28d": 0,
  "formula_weights": {
   "상황 질문": 1.0,
   "손해 피하기": 1.0,
   "숫자": 1.0,
-  "반전": 0.95,
-  "저격": 1.01
+  "반전": 1.0,
+  "저격": 1.0
  },
- "formulas": {
-  "저격": {
-   "avg": 9.0,
-   "n": 1
-  },
-  "반전": {
-   "avg": 7.0,
-   "n": 1
-  }
- },
- "types": {
-  "대표": {
-   "avg": 8.0,
-   "n": 2
-  },
-  "꿀팁": {
-   "avg": 10.0,
-   "n": 1
-  }
- },
- "hours": {
-  "05시": {
-   "avg": 10.0,
-   "n": 1
-  },
-  "13시": {
-   "avg": 8.0,
-   "n": 2
-  }
- },
- "top_posts": [
-  {
-   "views": 10,
-   "hook_formula": "",
-   "topic_source": "story 회차 · 쿠팡파트너스 로그인 풀림 → 링크 저장분(유일한 미사용분) 순수식품 rTG 오메가3 비타민D(리뷰 14,727·한 달 2,000명+ 구매) · Higgsfield 요금제 오류(Requires basic plan) 2회 → tip_post · 정보 출처: 제품 라벨·판매자 Q&A 답변",
-   "product": "순수식품 rTG 오메가3 비타민D 60정×3",
-   "format": "tip_post",
-   "when": "11/10 05:01",
-   "permalink": "https://www.threads.com/@kkul394/post/DfiJJWNlAwc"
-  },
-  {
-   "views": 9,
-   "hook_formula": "저격",
-   "topic_source": "11월 season_topics '해 짧아진 겨울, 출퇴근길이 깜깜(비타민D)' → 쿠팡 '비타민D' 연관검색어 '비타민d2000' → 판매량순 2위 종근당건강 비타민D 2000IU(리뷰 54,840·최고 83%·10,900원·1정당 121원). 1위 종근당 칼슘앤마그네슘은 최근 게시 상품 · 쿠팡파트너스 로그인 풀림으로 링크 저장분 사용 · Higgsfield 'Requires basic plan' 오류 2회 → scene_story 대신 buying_guide(tip_post는 직전 게시 형식)",
-   "product": "종근당건강 비타민D 2000IU 90정",
-   "format": "buying_guide",
-   "when": "11/09 13:29",
-   "permalink": "https://www.threads.com/@kkul394/post/DfgebyWliOA"
-  },
-  {
-   "views": 7,
-   "hook_formula": "반전",
-   "topic_source": "make-up(07:37 story 회차) · 11월 season_topics '수험생 가족 오후 처짐(마그네슘)' · 쿠팡파트너스 로그인 풀림 → 링크 저장분 99바이탈 맘편한 마그네슘(리뷰 1,023·효능 아주만족 95%·1개 9,900원) · 종근당 비타민D 저장분은 오늘 다른 회차가 사용 · Higgsfield 크레딧 부족(0.21<0.25) → tip 형식 대신 problem_solution(tip_post·buying_guide는 최근 2개 형식)",
-   "product": "99바이탈 맘편한 마그네슘 360정",
-   "format": "problem_solution",
-   "when": "11/09 13:30",
-   "permalink": "https://www.threads.com/@kkul394/post/DfgelRZFvez"
-  }
- ]
+ "formulas": {},
+ "types": {},
+ "hours": {},
+ "top_posts": []
 }
